@@ -1,0 +1,104 @@
+# Creating a Dictionary
+
+mobile = {
+    "phone": "Samsung",
+    "model": "M13",
+    "cost": "30,000",
+    "RAM": "6gb",
+    "storage": "128gb"
+}
+
+print(mobile)
+{'phone': 'Samsung', 'model': 'M13', 'cost': '30,000', 'RAM': '6gb', 'storage': '128gb'}
+#Print Dictionary
+
+print("Mobile Details:", mobile)
+Mobile Details: {'phone': 'Samsung', 'model': 'M13', 'cost': '30,000', 'RAM': '6gb', 'storage': '128gb'}
+# Check Type
+
+print("Type:", type(mobile))
+Type: <class 'dict'>
+# keys()
+
+print("Keys:", mobile.keys())
+Keys: dict_keys(['phone', 'model', 'cost', 'RAM', 'storage'])
+#  values()
+
+print("Values:", mobile.values())
+Values: dict_values(['Samsung', 'M13', '30,000', '6gb', '128gb'])
+# Accessing Values
+
+print("Phone:", mobile["phone"])
+Phone: Samsung
+#get()
+
+print("Model:", mobile.get("model"))
+Model: M13
+#  Updating Existing Value
+
+mobile["cost"] = "25,000"
+print("Updated Mobile:", mobile)
+Updated Mobile: {'phone': 'Samsung', 'model': 'M13', 'cost': '25,000', 'RAM': '6gb', 'storage': '128gb'}
+#  Adding New Items
+
+mobile["color"] = "Black"
+mobile["battery"] = "6000mAh"
+print("After Adding:", mobile)
+After Adding: {'phone': 'Samsung', 'model': 'M13', 'cost': '25,000', 'RAM': '6gb', 'storage': '128gb', 'color': 'Black', 'battery': '6000mAh'}
+#  setdefault()
+
+mobile.setdefault("warranty", "1 Year")
+print("After Setdefault:", mobile)
+After Setdefault: {'phone': 'Samsung', 'model': 'M13', 'cost': '25,000', 'RAM': '6gb', 'storage': '128gb', 'color': 'Black', 'battery': '6000mAh', 'warranty': '1 Year'}
+# pop()
+
+mobile.pop("color")
+print("After Pop:", mobile)
+After Pop: {'phone': 'Samsung', 'model': 'M13', 'cost': '25,000', 'RAM': '6gb', 'storage': '128gb', 'battery': '6000mAh', 'warranty': '1 Year'}
+# popitem()
+
+mobile.popitem()
+print("After Popitem:", mobile)
+After Popitem: {'phone': 'Samsung', 'model': 'M13', 'cost': '25,000', 'RAM': '6gb', 'storage': '128gb', 'battery': '6000mAh'}
+#  update()
+
+mobile.update({"RAM": "8gb", "storage": "256gb"})
+print("After Update:", mobile)
+After Update: {'phone': 'Samsung', 'model': 'M13', 'cost': '25,000', 'RAM': '8gb', 'storage': '256gb', 'battery': '6000mAh'}
+# copy()
+
+mobile_copy = mobile.copy()
+print("Copied Dictionary:", mobile_copy)
+Copied Dictionary: {'phone': 'Samsung', 'model': 'M13', 'cost': '25,000', 'RAM': '8gb', 'storage': '256gb', 'battery': '6000mAh'}
+#  Nested Dictionary
+
+mobile["features"] = {
+    "camera": "50MP",
+    "display": "FHD+",
+    "processor": "Exynos"
+}
+print("Nested Dictionary:", mobile)
+Nested Dictionary: {'phone': 'Samsung', 'model': 'M13', 'cost': '25,000', 'RAM': '8gb', 'storage': '256gb', 'battery': '6000mAh', 'features': {'camera': '50MP', 'display': 'FHD+', 'processor': 'Exynos'}}
+#  Accessing Nested Dictionary
+
+print("Camera:", mobile["features"]["camera"])
+Camera: 50MP
+#  fromkeys()
+
+items = ["brand", "model", "price"]
+new_mobile = dict.fromkeys(items, "Not Available")
+print("Fromkeys:", new_mobile)
+Fromkeys: {'brand': 'Not Available', 'model': 'Not Available', 'price': 'Not Available'}
+#  len()
+
+print("Length:", len(mobile))
+Length: 7
+#  Membership Operator
+
+print("Is model available?", "model" in mobile)
+Is model available? True
+#  clear()
+new_mobile.clear()
+print("After Clear:", new_mobile)
+After Clear: {}
+ 
